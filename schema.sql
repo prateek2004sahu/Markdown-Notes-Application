@@ -1,0 +1,14 @@
+-- Create Database
+CREATE DATABASE IF NOT EXISTS notes_app;
+
+-- Use Database
+USE notes_app;
+
+-- Notes Table
+CREATE TABLE IF NOT EXISTS notes (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(255) NOT NULL,
+    content TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
